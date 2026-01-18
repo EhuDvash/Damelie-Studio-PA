@@ -11,7 +11,7 @@
     "db:studio": "npx prisma studio",
     "db:seed": "npx tsx prisma/seed.ts",
     "db:reset": "npx prisma db push --force-reset && npm run db:seed",
-    "postinstall": "npx prisma generate"
+    "postinstall": "echo skipping prisma generate on vercel"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^2.0.53",
