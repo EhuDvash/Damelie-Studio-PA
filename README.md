@@ -159,4 +159,6 @@ Private - Damelie Studio © 2024
 
 ---
 
+<!-- redeploy -->
+
 Built with ❤️ for construction project management in Mallorca
